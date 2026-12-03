@@ -8,7 +8,7 @@ This portfolio highlights projects from EC EN 340 Circuit Design 1 and demonstra
 
 ## Selected Projects
 
-### 1. [Inverting Op-Amp Design](./op_amp_amplifier)
+### 1. [Inverting Op-Amp Design](./op_amp_amplifier/README.md)
 
 **Problem:** Develop an inverting operational amplifier and understand the relationship between input and output voltage.
 
@@ -18,7 +18,7 @@ This portfolio highlights projects from EC EN 340 Circuit Design 1 and demonstra
 
 **What This Demonstrates:** Understanding of operational amplifier configurations, circuit analysis, and voltage gain.
 
-### 2. Laser Tag PCB
+### 2. [Laser Tag PCB](./laser_tag_board/README.md)
 
 **Problem:** Develop a transmitter and receiver for a functional laser tag gun that receives player frequencies from a great distance and removes noise.
 
