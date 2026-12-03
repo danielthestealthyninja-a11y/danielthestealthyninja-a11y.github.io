@@ -21,13 +21,13 @@ This portfolio highlights projects from EC EN 340 Circuit Design 1 and demonstra
 ### 2. [Laser Tag PCB](./laser_tag_board/README.md)
 
 **Problem:** Develop a transmitter and receiver for a functional laser tag gun that receives player frequencies from a great distance and removes noise.
-
-**My Contribution:** Designed first simulation schematic for the receiver, tested physical components using oscilloscope, created the [receiver and transmitter schematic in KiCad](./images/laser_tag_kicad_sch.png), and researched and incorporated all footprints, tracks, and measurements for the [final PCB design](./images/laser_tag_pcb_design.png).
-
+![receiver and transmitter schematic in KiCad](./images/laser_tag_kicad_sch.png)
+**My Contribution:** Designed first simulation schematic for the receiver, tested physical components using oscilloscope, created the receiver and transmitter schematic in KiCad, and researched and incorporated all footprints, tracks, and measurements for the final PCB design.
+![final PCB design](./images/laser_tag_pcb_design.png)
 **Result:** Developed a working PCB that amplifies receiving player frequencies and minimizes noise through bandpass filter.
 
-**What This Demonstrates:** Experience with [oscilloscope testing](./images/laser_tag_receiver_oscope.png), simulation, KiCad simulation plus PCB design, and low-pass and high-pass filters.
-
+**What This Demonstrates:** Experience with oscilloscope testing, simulation, KiCad simulation plus PCB design, and low-pass and high-pass filters.
+![oscilloscope testing](./images/laser_tag_receiver_oscope.png)
 
 
 ## Design Journey
