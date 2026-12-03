@@ -26,7 +26,7 @@ This portfolio highlights projects from EC EN 340 Circuit Design 1 and demonstra
 
 **Result:** Developed a working PCB that amplifies receiving player frequencies and minimizes noise through bandpass filter.
 
-**What This Demonstrates:** Experience with [oscilloscope testing](laser_tag_receiver_oscope.png), simulation, KiCad simulation plus PCB design, and low-pass and high-pass filters.
+**What This Demonstrates:** Experience with [oscilloscope testing](./images/laser_tag_receiver_oscope.png), simulation, KiCad simulation plus PCB design, and low-pass and high-pass filters.
 
 
 
