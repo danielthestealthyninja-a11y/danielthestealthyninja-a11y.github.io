@@ -8,7 +8,7 @@ This portfolio highlights projects from EC EN 340 Circuit Design 1 and demonstra
 
 ## Selected Projects
 
-### 1. Inverting Op-Amp Design
+### 1. [Inverting Op-Amp Design](./op_amp_amplifier)
 
 **Problem:** Develop an inverting operational amplifier and understand the relationship between input and output voltage.
 
@@ -22,9 +22,9 @@ This portfolio highlights projects from EC EN 340 Circuit Design 1 and demonstra
 
 **Problem:** Develop a transmitter and receiver for a functional laser tag gun that receives player frequencies from a great distance and removes noise.
 
-**My Contribution:** Designed first simulation schematic for the receiver, tested physical components using oscilloscope, built the receiver and transmitter schematic on KiCad, and researched and incorporated all footprints, tracks, and measurements for the final PCB design.
+**My Contribution:** Designed first simulation schematic for the receiver, tested physical components using oscilloscope, created the receiver and transmitter schematic in KiCad, and researched and incorporated all footprints, tracks, and measurements for the final PCB design.
 
-**Result:** Developed a working PCB that amplifies receiving player frequencies and eliminated noise through bandpass filter.
+**Result:** Developed a working PCB that amplifies receiving player frequencies and minimizes noise through bandpass filter.
 
 **What This Demonstrates:** Experience with oscilloscope testing, simulation, KiCad simulation plus PCB design, and low-pass and high-pass filters.
 
@@ -47,3 +47,7 @@ One BYU Aim that connects with my experience in EC EN 340 is **Intellectually En
 Throughout this semester, I have learned to apply theoretical concepts to practical engineering problems. Rather than simply memorizing equations, I have developed a better understanding of how circuits behave and how to use engineering tools to design and evaluate systems.
 
 This experience reflects BYU's goal of developing students who can think critically, develop professional competence, and apply their education to real-world problems.
+
+Another BYU Aim that was strengthened during this course is **Lifelong Learning and Service**.
+
+Throughout this course, I learned that engineering requires more than just knowing how to design a circuit. It also requires being willing to learn from mistakes and continually improve my work. During my projects, I encountered problems that I did not immediately know how to solve. I had to research different approaches, test my designs, and make changes when something did not work as expected. This helped me become more comfortable with solving unfamiliar problems independently. I believe this connects to BYU's aim of becoming a lifelong learner because the skills I developed in this class will help me continue learning and improving as an engineer throughout my career.
